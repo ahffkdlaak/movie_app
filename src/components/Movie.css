@@ -1,8 +1,4 @@
 .movies .movie {
-    display: grid;
-    grid-template-columns: 150px 1fr;
-    grid-gap: 30px;
-    align-items: start;
     background-color: white;
     margin-bottom: 70px;
     font-weight: 300;
@@ -13,6 +9,14 @@
     0 -6px 16px -6px rgba(0, 0, 0, 0.025);
 }
 
+.movies .movie a {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    grid-gap: 30px;
+    align-items: start;
+    text-decoration: none;
+    color: inherit;
+}
 .movie img {
     margin-top: -50px;
     width: 100%;
